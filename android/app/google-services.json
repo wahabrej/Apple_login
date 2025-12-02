@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "458828593998",
+    "project_id": "hmlegent-45240",
+    "storage_bucket": "hmlegent-45240.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458828593998:android:ee40752c271fdb8e5efc1f",
+        "android_client_info": {
+          "package_name": "com.calculator.camera"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "458828593998-cbqa5dh9e5apudf1c1s47hd863ka6lrc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkLL-knT9fvpXOF20iFivECmQH_WSneqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "458828593998-cbqa5dh9e5apudf1c1s47hd863ka6lrc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "458828593998-7uunhb390c5hr47h82hknanb8u1a0qe3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cameraAppWahab"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458828593998:android:3fe29de7dd0059765efc1f",
+        "android_client_info": {
+          "package_name": "com.example.camera_app_wahab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "458828593998-cbqa5dh9e5apudf1c1s47hd863ka6lrc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkLL-knT9fvpXOF20iFivECmQH_WSneqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "458828593998-cbqa5dh9e5apudf1c1s47hd863ka6lrc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "458828593998-7uunhb390c5hr47h82hknanb8u1a0qe3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cameraAppWahab"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458828593998:android:b72df4daed4b2e395efc1f",
+        "android_client_info": {
+          "package_name": "com.example.hmlegends"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "458828593998-4u30d6asq1f9tpeuek6qdjh9olvnmtsr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hmlegends",
+            "certificate_hash": "27dd0e05815562c84c49460a114d6c2c6f2f2862"
+          }
+        },
+        {
+          "client_id": "458828593998-cbqa5dh9e5apudf1c1s47hd863ka6lrc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkLL-knT9fvpXOF20iFivECmQH_WSneqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "458828593998-cbqa5dh9e5apudf1c1s47hd863ka6lrc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "458828593998-7uunhb390c5hr47h82hknanb8u1a0qe3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cameraAppWahab"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
